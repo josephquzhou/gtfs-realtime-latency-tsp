@@ -172,6 +172,8 @@ def training_grid(grid, smoke_test):
     if not smoke_test:
         return grid
     reduced = {key: values[:1] for key, values in grid.items()}
-    if "regressor__max_iter" in reduced:
+    if "regressor__solver" in reduced:
         reduced["regressor__solver"] = ["adam"]
+        # The synthetic demo uses a looser loss tolerance to keep fits short.
+        reduced["regressor__tol"] = [0.01]
     return reduced

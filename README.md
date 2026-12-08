@@ -16,7 +16,9 @@ source .venv/bin/activate
 python -m pip install -r requirements-standalone.txt
 ```
 
-## Run the CPU demo
+Training and inference run on a CPU without a GPU or CUDA.
+
+## Run the demo
 
 ```bash
 python examples/run_cpu_demo.py
@@ -39,7 +41,7 @@ python src/plot_results.py data/route_66/results --route 66
 python src/getLatency.py /path/to/latency-logs --output-dir data/agency_latency
 ```
 
-For Route 215, use `--route 215` on the first four commands and substitute `data/route_215` for `data/route_66`. The latency analyzer can process an agency's logs independently of the model experiments. See the [input schema and experiment notes](docs/README_data.md) for fields, units, and evaluation details.
+For Route 215, use `--route 215` on the first four commands and substitute `data/route_215` for `data/route_66`. The latency analyzer can process an agency's logs independently of the model experiments. See [analysis inputs and outputs](docs/analysis-inputs-and-outputs.md) for log fields, units, and evaluation metrics.
 
 | Directory | Contents |
 | --- | --- |
@@ -49,6 +51,6 @@ For Route 215, use `--route 215` on the first four commands and substitute `data
 
 The repository includes a synthetic log generator. Recreating the published tables and figures requires the original agency and MBTA research logs.
 
-## Standalone export
+## Code history and validation
 
-The [export manifest](docs/github_export_files.txt) lists the files required for a standalone checkout. See the [release notes](docs/README_release.md) for source provenance, code adaptations, and validation scope.
+See [code history and validation](docs/code-history-and-validation.md) for the archived code, changes for standalone use, and CPU demo results.
