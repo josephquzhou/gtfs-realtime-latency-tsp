@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: GTFS Realtime Latency Compensation for Transit Signal Priority
+message: "If you use this software, please cite the associated paper."
+type: software
+authors:
+  - given-names: Joseph Q.
+    family-names: Zhou
+    orcid: https://orcid.org/0000-0002-2426-5658
+preferred-citation:
+  type: article
+  title: Addressing Data Latency in GTFS (General Transit Feed Specification) Realtime to Improve Transit Signal Priority
+  authors:
+    - given-names: Joseph Q.
+      family-names: Zhou
+      orcid: https://orcid.org/0000-0002-2426-5658
+    - given-names: Jay
+      family-names: Jackson
+    - given-names: Pam
+      family-names: Stravitz
+    - given-names: Gregory J.
+      family-names: Barlow
+    - given-names: Peter
+      family-names: Koonce
+  journal: Transportation Research Record
+  year: 2025
+  volume: 2679
+  issue: 1
+  start: 1329
+  end: 1341
+  doi: 10.1177/03611981241255027
